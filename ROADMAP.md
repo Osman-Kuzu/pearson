@@ -8,7 +8,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 - [x] `python -m unittest test_pearson.py` passes
 
 ## Later
-- [ ] Spearman rank correlation
+- [x] Spearman rank correlation
 - [ ] Correlation matrix for more than two series
 
 ## Not in this repository

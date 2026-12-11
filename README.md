@@ -33,3 +33,16 @@ python -m unittest test_pearson.py
 Two series, Pearson only. No Spearman and no correlation matrix. Both are unchecked in `ROADMAP.md`. Standard library only.
 
 MIT.
+## Arguments
+
+```
+python pearson.py 1,2,3 3,5,7
+```
+
+```
+0.9999999999999999
+```
+
+That is 1, up to the last bit of the float multiply. No arguments still prints the example above.
+
+`spearman` ranks both series, averaging ties, then calls `pearson` on the ranks. The same line returns `0.9999999999999999`.

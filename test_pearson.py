@@ -10,5 +10,8 @@ class T(unittest.TestCase):
             m.pearson([1.0, 1.0, 1.0], [1.0, 2.0, 3.0])
 
 
+    def test_spearman(self):
+        self.assertAlmostEqual(m.spearman([1.0, 2.0, 3.0], [3.0, 5.0, 7.0]), 1.0)
+
 if __name__ == "__main__":
     unittest.main()
